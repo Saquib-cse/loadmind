@@ -1,0 +1,6 @@
+{
+  "name": "LoadMind",
+  "description": "AI-powered backend performance monitoring dashboard for APIs, traffic analytics, anomaly detection, load testing, and incident investigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
